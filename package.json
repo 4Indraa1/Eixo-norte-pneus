@@ -1,0 +1,13 @@
+{
+  "name": "projeto-pneus",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto de extensão do ENIAC. Galeria acadêmica e demonstração de vendas e estoque de pneus.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
